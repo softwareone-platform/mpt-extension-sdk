@@ -27,7 +27,7 @@ dev = [
     "flake8-aaa==0.17.*", # also update pre-commit config
     "flake8-pyproject==1.2.*", # also update pre-commit config
     "freezegun==1.5.*",
-    "httpx2==2.16.*", # starlette.testclient deprecates httpx in favour of httpx2
+    "httpx2==2.17.*", # starlette.testclient deprecates httpx in favour of httpx2
     "ipdb==0.13.*",
     "ipython==9.*",
     "mypy==2.4.*",
