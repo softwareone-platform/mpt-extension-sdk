@@ -16,7 +16,7 @@ class ScheduleRouter(BaseExtensionRouter):
         self,
         path: str,
         *,
-        id: str,  # ruff:ignore[builtin-argument-shadowing] - metadata contract uses "id"
+        id: str,  # ruff:ignore[builtin-parameter-shadowing] - metadata contract uses "id"
         name: str,
         description: str,
         cron: str,

@@ -32,7 +32,7 @@ class WebhookRouter(BaseExtensionRouter):
         self,
         path: str,
         *,
-        type: WebhookType | str,  # ruff:ignore[builtin-argument-shadowing] - metadata contract uses "type"
+        type: WebhookType | str,  # ruff:ignore[builtin-parameter-shadowing] - metadata contract uses "type"
         description: str,
         criteria: WebhookCriteria,
         context_adapter_type: type[ContextAdapter] | object | None = NO_CONTEXT_ADAPTER,
