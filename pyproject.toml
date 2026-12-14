@@ -27,7 +27,7 @@ dev = [
     "flake8-aaa==0.17.*", # also update pre-commit config
     "flake8-pyproject==1.2.*", # also update pre-commit config
     "freezegun==1.5.*",
-    "httpx2==2.17.*", # starlette.testclient deprecates httpx in favour of httpx2
+    "httpx2==2.18.*", # starlette.testclient deprecates httpx in favour of httpx2
     "ipdb==0.13.*",
     "ipython==9.*",
     "mypy==2.4.*",
@@ -39,7 +39,7 @@ dev = [
     "pytest-mock==3.17.*",
     "pytest-randomly==5.1.*",
     "pytest-xdist==3.8.*",
-    "ruff==0.17.6", # force ruff version to have same formatting everywhere, also update in pre-commit config
+    "ruff==0.17.7", # force ruff version to have same formatting everywhere, also update in pre-commit config
     "wemake-python-styleguide==1.9.*", # also update pre-commit config
 ]
 
@@ -175,18 +175,18 @@ ignore = [
     "undocumented-magic-method", # docstring for magic methods
     "undocumented-public-nested-class",
     "undocumented-public-init",
-    "incorrect-blank-line-before-class",
-    "multi-line-summary-first-line",
-    "non-imperative-mood",
+    "incorrect-blank-line-before-class-docstring",
+    "multiline-docstring-summary-on-separate-line",
+    "non-imperative-docstring-summary",
     "docstring-starts-with-this",
-    "non-capitalized-section-name",
+    "incorrectly-capitalized-docstring-section-name",
     "single-line-implicit-string-concatenation",  # implicit string concat conflicts with `ruff format`
     "explicit-string-concatenation",  # prefer explicit string concat over implicit concat
     "PLR09",   # we have our own complexity rules
     "magic-value-comparison", # do not report magic numbers
-    "no-self-use", # do not require classmethod / staticmethod when self not used
+    "unused-self", # do not require classmethod / staticmethod when self not used
     "pytest-raises-too-broad", # pytest.raises({exception}) is too broad, set the match parameter or use a more specific exception
-    "raise-vanilla-args",  # long exception messages from `tryceratops`
+    "raise-exception-with-message",  # long exception messages from `tryceratops`
 ]
 external = [ "AAA", "WPS" ]
 
@@ -206,14 +206,14 @@ convention = "google"
 
 [tool.ruff.lint.per-file-ignores]
 "tests/**.py" = [
-  "blank-lines-before-nested-definition", # flake8-aaa and nested test helpers conflict on blank-line expectations
+  "missing-blank-line-before-nested-definition", # flake8-aaa and nested test helpers conflict on blank-line expectations
   "undocumented-public-class", # missing docstring in public class
   "undocumented-public-method", # missing docstring in public method
   "undocumented-public-function", # missing docstring in public function
   "assert", # asserts
   "hardcoded-bind-all-interfaces", # local test runtime host values
   "hardcoded-password-string", # hardcoded passwords
-  "hardcoded-password-func-arg", # test tokens and API keys
+  "hardcoded-password-argument", # test tokens and API keys
   "hardcoded-temp-file", # tmp paths in tests
   "suspicious-subprocess-import", # subprocess calls are for tests
   "subprocess-without-shell-equals-true", # do not require `shell=True`
