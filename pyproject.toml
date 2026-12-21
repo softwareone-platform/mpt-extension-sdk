@@ -30,7 +30,7 @@ dev = [
     "httpx2==2.18.*", # starlette.testclient deprecates httpx in favour of httpx2
     "ipdb==0.13.*",
     "ipython==9.*",
-    "mypy==2.4.*",
+    "mypy==2.5.*",
     "pre-commit==4.7.*",
     "pytest>=9.1,<9.3",
     "pytest-asyncio==1.5.*",
@@ -38,8 +38,8 @@ dev = [
     "pytest-deadfixtures>=3.1,<4.1",
     "pytest-mock==3.17.*",
     "pytest-randomly==5.1.*",
-    "pytest-xdist==3.8.*",
-    "ruff==0.17.7", # force ruff version to have same formatting everywhere, also update in pre-commit config
+    "pytest-xdist==3.9.*",
+    "ruff==0.17.8", # force ruff version to have same formatting everywhere, also update in pre-commit config
     "wemake-python-styleguide==1.9.*", # also update pre-commit config
 ]
 
